@@ -1,4 +1,6 @@
-# claude-shipping-plugins
+# agent-shipping-plugins
+
+Formerly claude-shipping-plugins. The old repository address redirects here. A marketplace added under the old name keeps working through that redirect; new installs use the line below.
 
 A Claude Code plugin marketplace for the parts of shipping software that fail
 quietly. Every finding packaged here is one that leaves a green check mark: a
@@ -18,7 +20,7 @@ Two plugins:
 Add the marketplace, then install the plugin you want:
 
 ```
-/plugin marketplace add 0xelitesystem/claude-shipping-plugins
+/plugin marketplace add 0xelitesystem/agent-shipping-plugins
 /plugin install release-guard@elitesystem-shipping
 /plugin install repo-compliance@elitesystem-shipping
 ```
